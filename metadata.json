@@ -1,0 +1,6 @@
+{
+  "name": "KOSMON",
+  "description": "Kos Management System — portal kendali operasional pemilik kos untuk 12 kamar (K-01 s.d. K-12) dengan mode DEMO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
